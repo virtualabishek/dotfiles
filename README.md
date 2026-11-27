@@ -8,6 +8,7 @@ My Arch Linux setup: [Niri](https://github.com/YaLTeR/niri) + [Noctalia](https:/
 
 ```
 .
+├── bin/           # Helper scripts (xdg-terminal-exec → kitty)
 ├── fish/          # Fish shell config, functions & completions
 ├── fontconfig/    # JetBrainsMono Nerd Font as default monospace
 ├── gtk/           # GTK3 theme
@@ -29,6 +30,10 @@ Aliases I actually use: `c` for opencode, `f` for fastfetch. `tdl c` / `tdl a` f
 
 LazyVim-based. Clean, fast, gets out of your way.
 
+Neovim is the default app for text files, so double-clicking a file in Nautilus
+opens it in Neovim. Since `nvim.desktop` uses `Terminal=true`, GIO needs an
+`xdg-terminal-exec` implementation to open kitty — provided by `bin/.local/bin/xdg-terminal-exec`.
+
 ---
 
 ## Getting Started
@@ -40,10 +45,10 @@ yay -S noctalia
 git clone https://github.com/virtualabishek/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 
-stow fish niri noctalia kitty gtk fontconfig nvim
+stow bin fish niri noctalia kitty gtk fontconfig nvim
 ```
 
-This symlinks everything into `~/.config/`. Changed your mind? `stow --delete <package>` undoes it.
+This symlinks everything into `~/.config/` (and the helper scripts into `~/.local/bin/`). Changed your mind? `stow --delete <package>` undoes it.
 
 ---
 
