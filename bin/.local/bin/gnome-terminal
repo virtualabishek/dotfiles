@@ -1,0 +1,8 @@
+#!/bin/sh
+# Compatibility shim for apps that still call gnome-terminal.
+# The old version launched foot, which is no longer installed.
+if [ "$1" = "-e" ]; then
+	shift
+	exec kitty -- sh -c "$1"
+fi
+exec kitty -- "$@"
