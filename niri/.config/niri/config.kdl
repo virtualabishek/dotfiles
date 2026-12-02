@@ -329,6 +329,22 @@ window-rule {
     default-column-width { fixed 400; }
     default-window-height { fixed 600; }
 }
+
+// Utility apps always open floating.
+window-rule {
+    match app-id=r#"^org\.localsend\.localsend_app$"#
+    open-floating true
+    default-column-width { fixed 900; }
+    default-window-height { fixed 700; }
+}
+
+window-rule {
+    match app-id=r#"^org\.telegram\.desktop$"#
+    open-floating true
+    default-column-width { fixed 1000; }
+    default-window-height { fixed 800; }
+}
+
 // Kitty — default centered floating (1200x700), with tiling override for maximized
 window-rule {
     match app-id="kitty"
@@ -349,6 +365,21 @@ window-rule {
     open-floating true
     default-column-width { fixed 1200; }
     default-window-height { fixed 700; }
+}
+
+// Messaging and music players always open floating.
+window-rule {
+    match app-id="zapfast"
+    open-floating true
+    default-column-width { fixed 1000; }
+    default-window-height { fixed 800; }
+}
+
+window-rule {
+    match app-id="ytm-rs"
+    open-floating true
+    default-column-width { fixed 1100; }
+    default-window-height { fixed 750; }
 }
 
 
@@ -485,6 +516,8 @@ binds {
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty (Centered)" { spawn "kitty"; }
     Mod+Shift+Return hotkey-overlay-title="Open Terminal (Full Width)" { spawn "kitty" "--title=kitty-maximized"; }
     Mod+E hotkey-overlay-title="Open File Manager: Nautilus" { spawn "nautilus" "--new-window"; }
+    Mod+W hotkey-overlay-title="Open WhatsApp: ZapFast" { spawn "zapfast"; }
+    Mod+P hotkey-overlay-title="Open Music: YT Music" { spawn "ytm-rs"; }
     // Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     // Mod+D hotkey-overlay-title="Run an Application: Noctalia" { spawn "noctalia" "msg" "panel-toggle launcher"; }
     Mod+Shift+L hotkey-overlay-title="Lock the Screen" { spawn "noctalia" "msg" "session" "lock"; }
@@ -531,24 +564,24 @@ binds {
     Mod+Up    { focus-window-up; }
     Mod+Right { focus-column-right; }
     Mod+H     { focus-column-left; }
-    Mod+J     { focus-window-down; }
+    Mod+U     { focus-window-down; }
     Mod+K     { focus-window-up; }
-    Mod+L     { focus-column-right; }
+    Mod+I     { focus-column-right; }
 
     Mod+Ctrl+Left  { move-column-left; }
     Mod+Ctrl+Down  { move-window-down; }
     Mod+Ctrl+Up    { move-window-up; }
     Mod+Ctrl+Right { move-column-right; }
     Mod+Ctrl+H     { move-column-left; }
-    Mod+Ctrl+J     { move-window-down; }
+    Mod+Ctrl+U     { move-window-down; }
     Mod+Ctrl+K     { move-window-up; }
-    Mod+Ctrl+L     { move-column-right; }
+    Mod+Ctrl+I     { move-column-right; }
 
     // Alternative commands that move across workspaces when reaching
     // the first or last window in a column.
-    // Mod+J     { focus-window-or-workspace-down; }
+    // Mod+U     { focus-window-or-workspace-down; }
     // Mod+K     { focus-window-or-workspace-up; }
-    // Mod+Ctrl+J     { move-window-down-or-to-workspace-down; }
+    // Mod+Ctrl+U     { move-window-down-or-to-workspace-down; }
     // Mod+Ctrl+K     { move-window-up-or-to-workspace-up; }
 
     Mod+Home { focus-column-first; }
@@ -591,12 +624,12 @@ binds {
 
     Mod+Page_Down      { focus-workspace-down; }
     Mod+Page_Up        { focus-workspace-up; }
-    Mod+U              { focus-workspace-down; }
-    Mod+I              { focus-workspace-up; }
+    Mod+J              { focus-workspace-up; }
+    Mod+L              { focus-workspace-down; }
     Mod+Ctrl+Page_Down { move-column-to-workspace-down; }
     Mod+Ctrl+Page_Up   { move-column-to-workspace-up; }
-    Mod+Ctrl+U         { move-column-to-workspace-down; }
-    Mod+Ctrl+I         { move-column-to-workspace-up; }
+    Mod+Ctrl+J         { move-column-to-workspace-up; }
+    Mod+Ctrl+L         { move-column-to-workspace-down; }
 
     // Alternatively, there are commands to move just a single window:
     // Mod+Ctrl+Page_Down { move-window-to-workspace-down; }
@@ -731,7 +764,7 @@ binds {
     // Toggle tabbed column display mode.
     // Windows in this column will appear as vertical tabs,
     // rather than stacked on top of each other.
-    Mod+W { toggle-column-tabbed-display; }
+    Mod+Shift+W { toggle-column-tabbed-display; }
 
     // Actions to switch layouts.
     // Note: if you uncomment these, make sure you do NOT have
@@ -769,7 +802,7 @@ binds {
     Mod+Shift+P { power-off-monitors; }
 
     // Duplicate/mirror focused output to projector
-    Mod+P repeat=false { spawn-sh "wl-mirror $(niri msg --json focused-output | jq -r .name)"; }
+    Mod+Alt+P repeat=false { spawn-sh "wl-mirror $(niri msg --json focused-output | jq -r .name)"; }
 }
 
 include "noctalia.kdl"
