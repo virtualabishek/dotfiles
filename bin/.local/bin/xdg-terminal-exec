@@ -1,7 +1,7 @@
 #!/bin/sh
 # Minimal xdg-terminal-exec implementation.
 #
-# GIO (used by Nautilus and other GTK apps) launches apps whose .desktop file
+# GIO (used by Luciole and other GTK apps) launches apps whose .desktop file
 # has Terminal=true by calling:
 #
 #     xdg-terminal-exec <command> [args...]

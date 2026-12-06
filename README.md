@@ -30,7 +30,7 @@ Aliases I actually use: `c` for opencode, `f` for fastfetch. `tdl c` / `tdl a` f
 
 LazyVim-based. Clean, fast, gets out of your way.
 
-Neovim is the default app for text files, so double-clicking a file in Nautilus
+Neovim is the default app for text files, so double-clicking a file in Luciole
 opens it in Neovim. Since `nvim.desktop` uses `Terminal=true`, GIO needs an
 `xdg-terminal-exec` implementation to open kitty — provided by `bin/.local/bin/xdg-terminal-exec`.
 
@@ -79,9 +79,9 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + [` / `Mod + ]` | Consume/expel window left/right |
 | `Mod + ,` / `Mod + .` | Consume / expel window |
 | `Mod + B` | Zen Browser |
-| `Mod + Ctrl + B` | Brave Browser |
+| `Mod + Shift + B` | Brave Browser |
 | `Mod + Ctrl + T` | btop (in kitty) |
-| `Mod + E` | Nautilus file manager (floating 800x600) |
+| `Mod + E` | Luciole file manager (floating 800x600) |
 | `Mod + Space` | Noctalia launcher |
 | `Mod + Shift + L` | Lock screen |
 | `Mod + Shift + T` | Toggle Noctalia bar |
@@ -95,6 +95,7 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + H / U / K / I` | Focus: left/down/up/right |
 | `Mod + Ctrl + H / U / K / I` | Move window: left/down/up/right |
 | `Mod + J / L` | Focus previous/next workspace |
+| `Mod + Tab` | Jump to the previous workspace |
 | `Mod + Ctrl + J / L` | Move column to previous/next workspace |
 | `Mod + Shift + H / J / K` | Focus monitor: left/down/up |
 | `Mod + Shift + Ctrl + H / J / K / L` | Move column to monitor |
