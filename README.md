@@ -30,7 +30,7 @@ Aliases I actually use: `c` for opencode, `f` for fastfetch. `tdl c` / `tdl a` f
 
 LazyVim-based. Clean, fast, gets out of your way.
 
-Neovim is the default app for text files, so double-clicking a file in Nautilus
+Neovim is the default app for text files, so double-clicking a file in Luciole
 opens it in Neovim. Since `nvim.desktop` uses `Terminal=true`, GIO needs an
 `xdg-terminal-exec` implementation to open kitty — provided by `bin/.local/bin/xdg-terminal-exec`.
 
@@ -68,7 +68,9 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + Shift + C` | Center all columns |
 | `Mod + V` | Toggle floating |
 | `Mod + Shift + V` | Focus toggle (floating/tiling) |
-| `Mod + W` | Toggle column tabbed display |
+| `Mod + W` | Open ZapFast (WhatsApp) |
+| `Mod + P` | Open YT Music |
+| `Mod + Shift + W` | Toggle column tabbed display |
 | `Mod + R` / `Mod + Shift + R` | Cycle column width |
 | `Mod + Ctrl + Shift + R` | Cycle window height |
 | `Mod + Ctrl + R` | Reset window height |
@@ -77,9 +79,9 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + [` / `Mod + ]` | Consume/expel window left/right |
 | `Mod + ,` / `Mod + .` | Consume / expel window |
 | `Mod + B` | Zen Browser |
-| `Mod + Ctrl + B` | Brave Browser |
+| `Mod + Shift + B` | Brave Browser |
 | `Mod + Ctrl + T` | btop (in kitty) |
-| `Mod + E` | Nautilus file manager (floating 800x600) |
+| `Mod + E` | Luciole file manager (floating 800x600) |
 | `Mod + Space` | Noctalia launcher |
 | `Mod + Shift + L` | Lock screen |
 | `Mod + Shift + T` | Toggle Noctalia bar |
@@ -90,18 +92,21 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + Ctrl + C` | Noctalia clipboard |
 | `Mod + O` | Toggle overview |
 | `Mod + Shift + P` | Power off monitors |
-| `Mod + H / J / K / L` | Focus: left/down/up/right |
-| `Mod + Ctrl + H / J / K / L` | Move window: left/down/up/right |
+| `Mod + H / U / K / I` | Focus: left/down/up/right |
+| `Mod + Ctrl + H / U / K / I` | Move window: left/down/up/right |
+| `Mod + J / L` | Focus previous/next workspace |
+| `Mod + Tab` | Jump to the previous workspace |
+| `Mod + Ctrl + J / L` | Move column to previous/next workspace |
 | `Mod + Shift + H / J / K` | Focus monitor: left/down/up |
 | `Mod + Shift + Ctrl + H / J / K / L` | Move column to monitor |
 | `Mod + Left / Right / Up / Down` | Focus direction |
 | `Mod + Home` / `Mod + End` | Focus first/last column |
-| `Mod + Page_Down(U)` / `Mod + Page_Up(I)` | Focus workspace down/up |
+| `Mod + Page_Down` / `Mod + Page_Up` | Focus workspace down/up |
 | `Mod + 1-9` | Switch to workspace |
 | `Mod + Shift + 1-9` | Move window to workspace |
 | `Mod + Ctrl + 1-9` | Move column to workspace |
 | `Mod + Shift + Page_Down(U)` / `Mod + Page_Up(I)` | Move workspace down/up |
-| `Mod + Ctrl + Page_Down(U)` / `Mod + Page_Up(I)` | Move column to workspace |
+| `Mod + Ctrl + Page_Down` / `Mod + Ctrl + Page_Up` | Move column to workspace |
 | `Mod + Shift + /` | Show hotkey overlay |
 | `Mod + Wheel Down/Up` | Focus workspace |
 | `Mod + Ctrl + Wheel Down/Up` | Move column to workspace |
