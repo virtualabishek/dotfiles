@@ -54,11 +54,37 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 
 ## Keybinds
 
-### Niri (Mod = Super)
+### ⭐ Important Hotkeys (manually changed)
+
+These are my own bindings, not niri defaults. Each has a `hotkey-overlay-title`, so they also show up in the **`Mod + Shift + /`** hotkey overlay.
+
+| Key | Action | Notes |
+|---|---|---|
+| `Mod + Return` | Open kitty (centered, 1200x700) | Replaces niri's default terminal |
+| `Mod + Shift + Return` | Open kitty (full width) | |
+| `Mod + B` | Zen Browser | My default browser |
+| `Mod + Shift + B` | Brave Browser | Secondary browser |
+| `Mod + E` | Luciole file manager | Floating 800x600 |
+| `Mod + W` | ZapFast (WhatsApp) | Floating 1000x800 |
+| `Mod + P` | Music player — **planned: `yt-dlp`** | Currently launches `ytm-rs` (YT Music, floating 1100x750); switch to a yt-dlp-based flow is in progress |
+| `Mod + Ctrl + T` | btop in kitty | Floating 1200x700 |
+| `Mod + Shift + L` | Lock screen (Noctalia) | |
+| `Mod + Shift + T` | Toggle Noctalia bar | |
+| `Mod + Escape` | Noctalia session panel | |
+| `Mod + Ctrl + C` | Noctalia clipboard | |
+| `Alt + Tab` | Noctalia window switcher | Main window switcher |
+| `Mod + Ctrl + Tab` | Noctalia window switcher | Alternate binding |
+| `Mod + Shift + Tab` | niri recent-windows switcher | Previews; workspace/output/all scopes |
+| `F8` / `XF86AudioMicMute` | Toggle microphone mute | F8 is a free key on this laptop |
+
+> When I change a bind, I update this table **and** keep its `hotkey-overlay-title` in `niri/.config/niri/config.kdl` so it stays visible in the overlay.
+
+### Niri — Full Reference (Mod = Super)
 
 | Key | Action |
 |---|---|
 | `Mod + Return` | Open kitty terminal (centered floating) |
+| `Mod + Shift + Return` | Open kitty terminal (full width) |
 | `Mod + Q` | Close window |
 | `Mod + F` | Maximize column |
 | `Mod + Shift + F` | Fullscreen |
@@ -96,6 +122,8 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Mod + Ctrl + H / U / K / I` | Move window: left/down/up/right |
 | `Mod + J / L` | Focus previous/next workspace |
 | `Mod + Tab` | Jump to the previous workspace |
+| `Alt + Tab` | Noctalia window switcher |
+| `Mod + Shift + Tab` | niri recent-windows switcher |
 | `Mod + Ctrl + J / L` | Move column to previous/next workspace |
 | `Mod + Shift + H / J / K` | Focus monitor: left/down/up |
 | `Mod + Shift + Ctrl + H / J / K / L` | Move column to monitor |
@@ -116,7 +144,7 @@ This symlinks everything into `~/.config/` (and the helper scripts into `~/.loca
 | `Ctrl + Print` | Screenshot full screen |
 | `Alt + Print` | Screenshot focused window |
 | `XF86AudioRaiseVolume / LowerVolume / Mute` | Volume control |
-| `XF86AudioMicMute` | Mute microphone |
+| `F8` / `XF86AudioMicMute` | Mute microphone |
 | `XF86Audio Play / Stop / Prev / Next` | Media control |
 | `XF86MonBrightnessUp / Down` | Brightness ±10% |
 | `Ctrl + Alt + Del` | Quit niri |

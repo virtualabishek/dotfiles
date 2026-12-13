@@ -7,6 +7,14 @@ environment {
     TERMINAL "kitty"
 }
 
+// Alt+Tab is bound to the Noctalia window switcher below. Use Mod+Shift+Tab
+// for niri's built-in recent-windows switcher (previews, workspace/output scopes).
+recent-windows {
+    binds {
+        Mod+Shift+Tab { previous-window; }
+    }
+}
+
 input {
     keyboard {
         xkb {
@@ -342,6 +350,17 @@ window-rule {
 window-rule {
     match app-id=r#"^org\.telegram\.desktop$"#
     open-floating true
+    default-column-width { fixed 1000; }
+    default-window-height { fixed 800; }
+}
+
+// Telegram's media viewer asks to open fullscreen. Keep it as a floating
+// overlay on top of the main Telegram window instead.
+window-rule {
+    match app-id=r#"^org\.telegram\.desktop$"# title="^Media viewer$"
+    open-floating true
+    open-fullscreen false
+    open-maximized false
     default-column-width { fixed 1000; }
     default-window-height { fixed 800; }
 }
@@ -777,6 +796,7 @@ binds {
     // since it will switch twice upon pressing the hotkey (once by xkb, once by niri).
     Mod+Space hotkey-overlay-title="Run an Application: Noctalia" { spawn "noctalia" "msg" "panel-toggle launcher"; }
     Mod+Ctrl+Space hotkey-overlay-title="Control Center: Noctalia" { spawn "noctalia" "msg" "panel-toggle control-center"; }
+    Alt+Tab hotkey-overlay-title="Window Switcher: Noctalia" { spawn "noctalia" "msg" "window-switcher"; }
     Mod+Ctrl+Tab hotkey-overlay-title="Window Switcher: Noctalia" { spawn "noctalia" "msg" "window-switcher"; }
     Mod+Alt+Tab hotkey-overlay-title="Settings: Noctalia" { spawn "noctalia" "msg" "settings-toggle"; }
     Mod+Alt+Space hotkey-overlay-title="Settings: Noctalia" { spawn "noctalia" "msg" "settings-toggle"; }
