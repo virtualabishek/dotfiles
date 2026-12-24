@@ -536,6 +536,7 @@ binds {
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty (Centered)" { spawn "kitty"; }
     Mod+Shift+Return hotkey-overlay-title="Open Terminal (Full Width)" { spawn "kitty" "--title=kitty-maximized"; }
     Mod+E hotkey-overlay-title="Open File Manager: Luciole" { spawn "luciole"; }
+    Mod+S hotkey-overlay-title="Toggle Voice Typing: Voxtype" { spawn "/home/abi/.local/bin/voxtype" "record" "toggle"; }
     Mod+W hotkey-overlay-title="Open WhatsApp: ZapFast" { spawn "zapfast"; }
     Mod+P hotkey-overlay-title="Open Music: YT Music" { spawn "ytm-rs"; }
     // Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
